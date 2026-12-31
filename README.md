@@ -2,7 +2,7 @@
 
 A source for [jinsb](https://github.com/34306/jinsb). Add this address in the app's **Sources** tab:
 
-    https://raw.githubusercontent.com/amania-Jailbreak/jinsb-source/main/repo.json
+    https://amania-jailbreak.github.io/jinsb-source/repo.json
 
 Then install **VideoWallpaper** from the source and switch it on in the Tweaks tab.
 
