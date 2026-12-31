@@ -10,7 +10,7 @@
    "description": "A looping video behind the lock screen and the home screen, played from a web address. Pauses in apps, in the always-on display and when the screen is off.",
    "section": "Wallpaper",
    "file": "packages/com.amania.videowallpaper-1.0.json",
-   "sha256": "50bb8a9546eb792781be31828b916b608b07c05e9f9d0d9e23d7e8bc9fd40a22",
+   "sha256": "5f91e5363d2f83b63a4902e746234b8778c3ae610afeb0ef84bccf394c3cad1f",
    "icon": "icons/com.amania.videowallpaper.png"
   }
  ],
