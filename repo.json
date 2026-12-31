@@ -3,6 +3,17 @@
  "description": "VideoWallpaper: a looping video behind the lock screen and the home screen.",
  "packages": [
   {
+   "id": "com.amania.islandoffset",
+   "name": "IslandOffset",
+   "version": "1.0",
+   "author": "amania",
+   "description": "Moves the Dynamic Island (the System Aperture) down below the camera cutout, and sideways.",
+   "section": "System",
+   "file": "packages/com.amania.islandoffset-1.0.json",
+   "sha256": "b56aa303a01acfd52e78ebd59af7645230b9f45e46038d906a4f09b962d33d18",
+   "icon": "icons/com.amania.islandoffset.png"
+  },
+  {
    "id": "com.amania.videowallpaper",
    "name": "VideoWallpaper",
    "version": "1.0",
